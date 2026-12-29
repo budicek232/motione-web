@@ -68,3 +68,9 @@ Virtuosity Drums
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/sfzinstruments/virtuosity_drums
   Used for: Acoustic Drum Kit, Hand Percussion, Drum and Bass Kit
+
+Letters of the notes and instrument names: Archivo
+  Author: The Archivo Project Authors (Omnibus-Type)
+  Licence: SIL Open Font License 1.1, https://openfontlicense.org
+  Source: https://github.com/Omnibus-Type/Archivo
+  Changes: one width, only the characters the interface needs
