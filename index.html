@@ -14,8 +14,8 @@
     <link rel="icon" href="./brand/motione.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./brand/motione-app-icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-BeBoCXm9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CB_6PJrV.css">
+    <script type="module" crossorigin src="./assets/index-DnHXlzb9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B4iSBnJl.css">
   </head>
   <body data-view="home">
     <header class="bar">
@@ -55,11 +55,13 @@
           <button class="key rec" id="record" type="button" disabled aria-pressed="false" data-tip="Record your performance. Settings choose between video and sound only."><svg data-icon="record"></svg><svg class="rec-mark" id="rec-mark" viewBox="0 0 96 96" aria-hidden="true"><path d="M4.85 63.89C13.87 62 18.16 53.32 18.31 44.75A4.7 4.7 0 0 1 27.69 45.25C27.12 57.43 18.05 68.74 5.15 68.11A2.12 2.12 0 0 1 4.85 63.89Z"/><path d="M8.71 78.41C29.13 72.63 34.71 43.5 36.83 25.51A4.7 4.7 0 0 1 46.17 26.49C43.79 47.32 34.02 79.67 9.29 82.59A2.12 2.12 0 0 1 8.71 78.41Z"/><path d="M19.92 88.47C45.63 75.77 49.14 33.24 55.39 8.6A4.7 4.7 0 0 1 64.61 10.4C58.09 36.78 51.21 82.83 21.08 92.53A2.12 2.12 0 0 1 19.92 88.47Z"/><path d="M38.64 89.07C58.84 75.67 65 45.61 72.51 24.13A4.7 4.7 0 0 1 81.49 26.87C73.5 49.57 64.26 82.15 40.36 92.93A2.12 2.12 0 0 1 38.64 89.07Z"/><path d="M59.51 89.13C71.88 77.97 78.99 60.74 86.24 46.01A4.7 4.7 0 0 1 94.76 49.99C86.74 65.1 76.99 84.36 61.49 92.87A2.12 2.12 0 0 1 59.51 89.13Z"/></svg><span id="record-text">Record</span></button>
           <button class="key" id="stop" type="button" disabled data-tip="End the session and release the camera"><svg data-icon="stop"></svg><span>Stop</span></button>
           <button class="key" id="mixer" type="button" aria-pressed="true" data-tip="Show or hide the channels, the output and the beat"><svg data-icon="mixer"></svg><span>Mixer</span><i class="lamp"></i></button>
+          <button class="key" id="help" type="button" popovertarget="help-panel" data-tip="Gestures, keys and a tour of the studio. Key ?."><svg data-icon="help"></svg><span>Help</span></button>
           <button class="key" id="settings" type="button" popovertarget="settings-panel" data-tip="Language, theme, light, labels and output level"><svg data-icon="settings"></svg><span>Settings</span></button>
         </div>
       </div>
 
       <div class="home-tools" id="home-tools">
+        <button class="link" type="button" popovertarget="help-panel">Help</button>
         <button class="link" id="open-studio" type="button">Open the studio</button>
         <div class="switch" role="group" aria-label="Language">
           <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
@@ -260,6 +262,43 @@
       <h3>Recordings</h3>
       <p class="credit">Electric piano: jRhodes3c by Jeff Learman, CC BY 4.0. All other instruments are free recordings under CC0.</p>
       <a href="./credits.txt" target="_blank" rel="noopener">Sources and licences</a>
+    </div>
+    <div class="sheet help-panel" id="help-panel" popover>
+      <h2>Help</h2>
+      <button class="button main" id="tour" type="button">Show me around the studio</button>
+      <h3>Playing</h3>
+      <dl class="facts-list">
+        <div><dt>Open hand</dt><dd>Plays a note. The wider, the louder and brighter.</dd></div>
+        <div><dt>Hand up and down</dt><dd>Changes the note</dd></div>
+        <div><dt>Hand left and right</dt><dd>Moves the sound to that side</dd></div>
+        <div><dt>Closed hand</dt><dd>Stops the note</dd></div>
+      </dl>
+      <h3>Gestures <span class="hint">as they are set in Hands</span></h3>
+      <dl class="facts-list">
+        <div><dt>Pinch</dt><dd data-gesture="pinch"></dd></div>
+        <div><dt>Fist</dt><dd data-gesture="fist"></dd></div>
+        <div><dt>Victory</dt><dd data-gesture="victory"></dd></div>
+        <div><dt>Three</dt><dd data-gesture="three"></dd></div>
+        <div><dt>Point</dt><dd data-gesture="point"></dd></div>
+        <div><dt>Quick close</dt><dd data-gesture="snap"></dd></div>
+      </dl>
+      <div class="keyboard">
+      <h3>Keyboard</h3>
+      <dl class="facts-list">
+        <div><dt><kbd>D</kbd></dt><dd>Drums on and off</dd></div>
+        <div><dt><kbd>1</kbd> – <kbd>6</kbd></dt><dd>Hit a drum</dd></div>
+        <div><dt><kbd>L</kbd></dt><dd>Record a loop</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>This help</dd></div>
+        <div><dt><kbd>Space</kbd></dt><dd>Opens the hand when you play without a camera, arrows move it</dd></div>
+      </dl>
+      </div>
+      <h3>When something does not work</h3>
+      <dl class="facts-list">
+        <div><dt>The hand moves the other way</dt><dd>Switch Mirror in the bar.</dd></div>
+        <div><dt>The hand is not found</dt><dd>Add light, step back and show the whole hand, best a little from the side.</dd></div>
+        <div><dt>Hits get lost</dt><dd>More light helps most. Then add sensitivity in Drums, or let the program learn your strokes.</dd></div>
+        <div><dt>No sound</dt><dd>Check the output level in Settings and the volume of your device.</dd></div>
+      </dl>
     </div>
     <div class="sheet layers-panel" id="layers-panel" popover>
       <h2>Layers</h2>
