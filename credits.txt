@@ -1,0 +1,70 @@
+Motione: sources of the instrument recordings
+
+Every acoustic instrument and the electric piano is played from recordings of a real instrument.
+Changes made to all recordings: selected, trimmed, tuned by measurement, levelled, looped where the note is held, encoded as Opus.
+
+Versilian Community Sample Library
+  Author: Versilian Studios and contributors
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sgossner/VCSL
+  Used for: Grand Piano, Upright Piano, Soft Piano, Concert Harp, Marimba, Vibraphone, Kalimba, Glockenspiel, Hand Chimes, Tubular Bells, Hand Percussion, Orchestral Percussion
+
+jRhodes3c, 1977 Rhodes Mark I Stage 73
+  Author: Jeff Learman
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Source: https://github.com/sfzinstruments/jlearman.jRhodes3c
+  Used for: Electric Piano
+
+VSCO 2 Community Edition
+  Author: Versilian Studios
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sgossner/VSCO-2-CE
+  Used for: Solo Violin, Violas, String Ensemble, Bowed Double Bass, Flute, Clarinet, Oboe, French Horn, Trumpet, Trombone
+
+Bigcat Cello
+  Author: Karoryfer Samples and Bigcat Instruments
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/karoryfer-bigcat.cello
+  Used for: Solo Cello
+
+Emilyguitar
+  Author: Karoryfer Samples
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/karoryfer.emilyguitar
+  Used for: Acoustic Steel Guitar
+
+Spanish Classical Guitar
+  Author: FreePats project
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/freepats/spanish-classical-guitar
+  Used for: Nylon Guitar
+
+Electric Guitar FSBS, clean
+  Author: FreePats project
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/freepats/electric-guitar-FSBS-clean
+  Used for: Electric Clean Guitar
+
+Black And Green Guitars
+  Author: Karoryfer Samples
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/karoryfer.black-and-green-guitars
+  Used for: Muted Guitar
+
+Double Bass
+  Author: D. Smolken
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/dsmolken.double-bass
+  Used for: Plucked Double Bass
+
+Hang in D minor
+  Author: FreePats project
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/freepats/hang-D-minor
+  Used for: Handpan
+
+Virtuosity Drums
+  Author: Versilian Studios and Karoryfer Samples
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/virtuosity_drums
+  Used for: Acoustic Drum Kit, Hand Percussion, Drum and Bass Kit
