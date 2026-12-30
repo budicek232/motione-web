@@ -30,10 +30,10 @@
     <link rel="icon" href="./brand/motione.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./brand/motione-app-icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-CtnvqCw1.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BCGvTw1m.js">
+    <script type="module" crossorigin src="./assets/index-DBPU8A0b.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BSPX1X_C.js">
     <link rel="stylesheet" crossorigin href="./assets/preload-helper-D0SYRJh3.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-CAIueqaP.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-D02Ou84d.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to the content</a>
@@ -50,7 +50,7 @@
           <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="EN, English">EN</button>
           <button type="button" data-language="cs" lang="cs" aria-pressed="false" aria-label="CZ, čeština">CZ</button>
         </div>
-        <a class="play" href="./app.html">Studio</a>
+        <a class="play" href="./app.html" aria-label="Enter the studio"><span class="long">Enter the studio</span><span class="short">Studio</span></a>
       </div>
     </header>
 
@@ -61,16 +61,16 @@
           <h1><span class="line">Make music with</span> <span class="word" id="word"><span>movement.</span></span></h1>
           <p>A musical instrument you play with your own hands. No keys, no musical training. Movement is enough.</p>
         </div>
-        <a class="key" id="key" href="./app.html"><b>Enter the studio</b><small>Free, right in your browser</small><span class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+        <p class="terms">Free, right in your browser. You turn the camera on inside.</p>
+        <a class="key" id="key" href="./app.html"><b>Enter the studio</b><span class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
       </section>
 
       <section class="try" id="try" aria-labelledby="try-title">
         <div class="try-say">
           <h2 id="try-title">Hand up, note up.</h2>
-          <p class="mouse">Hold the mouse button and drag. You are playing a concert grand.</p>
-          <p class="touch">Tap the strings. You are playing a concert grand.</p>
+          <p>Height picks the note, an open hand lets it sound. This is a concert grand from the studio.</p>
         </div>
-        <canvas id="player" role="application" data-theme="dark" tabindex="0" aria-label="A hand on strings. Hold space to open it and use the arrow keys to move it."></canvas>
+        <div class="ground"><canvas id="player" role="application" data-theme="dark" tabindex="0" aria-label="A hand on strings. Hold space to open it and use the arrow keys to move it."></canvas><p class="cue" id="cue" role="status"></p></div>
         <button class="live" id="live" type="button" aria-pressed="false">Play with a finger</button>
       </section>
 
@@ -87,12 +87,12 @@
           <li><button type="button">Loop</button></li>
           <li><button type="button">Drums</button></li>
         </ol>
-        <p class="note">Recorded in Motione itself.</p>
+        <p class="note"><span id="about"></span> <span>Recorded in Motione itself.</span></p>
       </section>
 
       <section class="sounds" id="sounds" data-theme="light" aria-labelledby="sounds-title">
         <h2 id="sounds-title">Real instruments. You just do not hold them.</h2>
-        <div class="shown" aria-hidden="true"><div id="print"></div><strong id="shown"></strong></div>
+        <div class="shown"><div id="print" aria-hidden="true"></div><strong id="shown" aria-hidden="true"></strong><span id="heard" role="status"></span></div>
         <div class="library">
           <p>Thirty of them are recordings of real instruments, fifteen are electronic. Tap a name and listen.</p>
           <div class="sets" id="sets" role="group" aria-label="Sound sets"></div>
@@ -111,7 +111,7 @@
       <section class="turn" id="end" aria-labelledby="end-title">
         <div class="sign" id="sign-end"></div>
         <h2 id="end-title">Your turn.</h2>
-        <a class="key" id="key-end" href="./app.html"><b>Enter the studio</b><small>Free, right in your browser</small><span class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+        <a class="key" id="key-end" href="./app.html"><b>Enter the studio</b><span class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
         <p class="last"><span>The camera of a laptop or a phone and a bit of light will do.</span><a class="sources" href="./credits.txt">Recordings and licences</a></p>
       </section>
     </main>
