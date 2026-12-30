@@ -2,8 +2,11 @@
   "name": "Motione",
   "short_name": "Motione",
   "description": "An instrument you play in the air. The camera follows your hands, their movement becomes light and sound.",
-  "start_url": "./",
+  "id": "./",
+  "start_url": "./app.html",
+  "scope": "./",
   "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
   "background_color": "#0c0b0a",
   "theme_color": "#151412",
   "icons": [
