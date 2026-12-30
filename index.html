@@ -27,8 +27,8 @@
     <link rel="icon" href="./brand/motione.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./brand/motione-app-icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-D2DalWE2.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DBHIsQzw.css">
+    <script type="module" crossorigin src="./assets/index-lFg5L7Zc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C76nto0B.css">
   </head>
   <body data-view="home">
     <noscript><p class="noscript">Motione needs JavaScript to run.</p></noscript>
@@ -46,7 +46,7 @@
       <div class="controls" id="controls" inert>
         <button class="source" id="link" type="button" popovertarget="camera-panel" data-state="off" data-tip="Camera, mirror and light"><i class="lamp"></i><svg data-icon="camera"></svg><b>Camera</b><span id="state" role="status">Not connected</span></button>
         <div class="keys" role="group" aria-label="Application">
-          <button class="key" id="mixer" type="button" aria-pressed="true" data-tip="Show or hide the volume of the voices and the beat"><svg data-icon="mixer"></svg><span>Mixer</span></button>
+          <button class="key" id="mixer" type="button" aria-pressed="true" data-tip="Show or hide the volume of the hands and the beat"><svg data-icon="mixer"></svg><span>Mixer</span></button>
           <button class="key" id="help" type="button" popovertarget="help-panel" data-tip="Gestures, keys and a tour of the studio. Key ?."><svg data-icon="help"></svg><span>Help</span></button>
           <button class="key" id="settings" type="button" popovertarget="settings-panel" data-tip="Language, theme, recording and light"><svg data-icon="settings"></svg><span>Settings</span></button>
         </div>
@@ -75,6 +75,7 @@
 
       <!-- What hands need while they play. On a phone the same keys stand like those of a camera. -->
       <section class="deck" id="deck" aria-label="Playing" inert>
+        <div class="instruments" id="instruments" role="group" aria-label="Instruments of the hands"></div>
         <div class="modes" role="group" aria-label="What plays">
           <button class="deck-key" id="drums" type="button" aria-pressed="false" data-tip="Turn the picture into six drums. Hit down with your hand. Key D."><svg data-icon="drums"></svg><span>Drums</span></button>
           <button class="deck-key" id="accompaniment" type="button" aria-pressed="true" data-tip="Drums, bass and chords play along"><svg data-icon="band"></svg><span>Band</span></button>
@@ -87,8 +88,6 @@
       </div>
         <div class="display" role="group" aria-label="Transport">
           <dl>
-            <div><dt>Time</dt><dd id="lcd-time">0:00</dd></div>
-            <div><dt>Bar</dt><dd id="lcd-bar">–</dd></div>
             <div><dt>Chord</dt><dd id="lcd-chord">–</dd></div>
           </dl>
           <button type="button" id="open-tempo" data-tip="Change tempo, key and band"><span>Tempo</span><b id="lcd-tempo">104</b></button>
@@ -144,7 +143,7 @@
       <aside class="side" id="side" aria-label="Mixer" inert>
         <div class="side-inner">
           <button class="now-playing" id="open-sounds" type="button" data-tip="Choose sounds"><b id="now-pack"></b><span id="now-line"></span><svg data-icon="down"></svg></button>
-          <section class="channels" id="voices" aria-label="Voices"></section>
+          <section class="channels" id="voices" aria-label="Volume of the hands"></section>
           <section class="master">
             <label for="volume">Output</label><span class="readout" id="out-level"></span>
             <div class="master-level" aria-hidden="true"><i id="out-bar"></i></div>
@@ -161,11 +160,11 @@
         <header>
           <div class="tabs" id="tabs" role="tablist" aria-label="Workspace">
             <button role="tab" type="button" id="tab-score" aria-controls="panel-score" aria-selected="true">Score</button>
-            <button role="tab" type="button" id="tab-sounds" aria-controls="panel-sounds" aria-selected="false" tabindex="-1">Sounds</button>
+            <button role="tab" type="button" id="tab-sounds" aria-controls="panel-sounds" aria-selected="false" tabindex="-1">Instruments</button>
             <button role="tab" type="button" id="tab-drums" aria-controls="panel-drums" aria-selected="false" tabindex="-1">Drums</button>
             <button role="tab" type="button" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1">Music</button>
             <button role="tab" type="button" id="tab-mix" aria-controls="panel-mix" aria-selected="false" tabindex="-1">Mix</button>
-            <button role="tab" type="button" id="tab-hands" aria-controls="panel-hands" aria-selected="false" tabindex="-1">Hands</button>
+            <button role="tab" type="button" id="tab-hands" aria-controls="panel-hands" aria-selected="false" tabindex="-1">Gestures</button>
             <button role="tab" type="button" id="tab-monitor" aria-controls="panel-monitor" aria-selected="false" tabindex="-1">Monitor</button>
           </div>
           <div class="dock-tools" id="timeline-tools">
@@ -290,7 +289,7 @@
         <div><dt>Hand left and right</dt><dd>Moves the sound to that side</dd></div>
         <div><dt>Closed hand</dt><dd>Stops the note</dd></div>
       </dl>
-      <h3>Gestures <span class="hint">as they are set in Hands</span></h3>
+      <h3>Gestures <span class="hint">as they are set in the card Gestures</span></h3>
       <dl class="facts-list">
         <div><dt>Pinch</dt><dd data-gesture="pinch"></dd></div>
         <div><dt>Fist</dt><dd data-gesture="fist"></dd></div>
