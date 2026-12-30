@@ -30,10 +30,10 @@
     <link rel="icon" href="./brand/motione.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./brand/motione-app-icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-DBPU8A0b.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BSPX1X_C.js">
+    <script type="module" crossorigin src="./assets/index-gvElBfE6.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-OHQJxElH.js">
     <link rel="stylesheet" crossorigin href="./assets/preload-helper-D0SYRJh3.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-D02Ou84d.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-1CxD_Qzk.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to the content</a>
@@ -61,23 +61,16 @@
           <h1><span class="line">Make music with</span> <span class="word" id="word"><span>movement.</span></span></h1>
           <p>A musical instrument you play with your own hands. No keys, no musical training. Movement is enough.</p>
         </div>
-        <p class="terms">Free, right in your browser. You turn the camera on inside.</p>
-        <a class="key" id="key" href="./app.html"><b>Enter the studio</b><span class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
-      </section>
-
-      <section class="try" id="try" aria-labelledby="try-title">
-        <div class="try-say">
-          <h2 id="try-title">Hand up, note up.</h2>
-          <p>Height picks the note, an open hand lets it sound. This is a concert grand from the studio.</p>
+        <div class="way">
+          <a class="key" id="key" href="./app.html"><b>Enter the studio</b></a>
+          <p class="terms">Free, right in your browser. You turn the camera on inside.</p>
         </div>
-        <div class="ground"><canvas id="player" role="application" data-theme="dark" tabindex="0" aria-label="A hand on strings. Hold space to open it and use the arrow keys to move it."></canvas><p class="cue" id="cue" role="status"></p></div>
-        <button class="live" id="live" type="button" aria-pressed="false">Play with a finger</button>
       </section>
 
       <section class="film" id="film" aria-labelledby="film-title">
         <h2 id="film-title">Two hands, and a band that joins in.</h2>
         <div class="run"><button class="loud" id="loud" type="button" aria-pressed="false">Play with sound</button><button class="halt" id="halt" type="button">Pause</button></div>
-        <div class="reel">
+        <div class="reel" id="film-window">
           <video id="reel" playsinline muted loop preload="none" aria-label="Recording from the studio: a melody, chords, the band, a loop and drums, all played by two hands"></video>
         </div>
         <ol class="parts" id="parts">
@@ -91,7 +84,7 @@
       </section>
 
       <section class="sounds" id="sounds" data-theme="light" aria-labelledby="sounds-title">
-        <h2 id="sounds-title">Real instruments. You just do not hold them.</h2>
+        <h2 id="sounds-title"><span>Real instruments.</span> <span>You just do not hold them.</span></h2>
         <div class="shown"><div id="print" aria-hidden="true"></div><strong id="shown" aria-hidden="true"></strong><span id="heard" role="status"></span></div>
         <div class="library">
           <p>Thirty of them are recordings of real instruments, fifteen are electronic. Tap a name and listen.</p>
@@ -111,7 +104,7 @@
       <section class="turn" id="end" aria-labelledby="end-title">
         <div class="sign" id="sign-end"></div>
         <h2 id="end-title">Your turn.</h2>
-        <a class="key" id="key-end" href="./app.html"><b>Enter the studio</b><span class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+        <a class="key" id="key-end" href="./app.html"><b>Enter the studio</b></a>
         <p class="last"><span>The camera of a laptop or a phone and a bit of light will do.</span><a class="sources" href="./credits.txt">Recordings and licences</a></p>
       </section>
     </main>
