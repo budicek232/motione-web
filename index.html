@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
   <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; worker-src &#39;self&#39; blob:; connect-src &#39;self&#39; https://storage.googleapis.com; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; media-src &#39;self&#39; blob:; font-src &#39;self&#39; data:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Motione – make music with movement</title>
@@ -10,14 +12,26 @@
     <meta property="og:title" content="Motione" />
     <meta property="og:description" content="An expressive musical instrument controlled by your hands. It runs in the browser and the camera picture never leaves your device." />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://budicek232.github.io/motione-web/" />
+    <meta property="og:site_name" content="Motione" />
+    <meta property="og:image" content="https://budicek232.github.io/motione-web/brand/motione-share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Motione logo next to a hand drawn in light that plays a glowing string" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://budicek232.github.io/motione-web/" />
+    <script type="application/ld+json">
+      { "@context": "https://schema.org", "@type": "WebApplication", "name": "Motione", "url": "https://budicek232.github.io/motione-web/", "image": "https://budicek232.github.io/motione-web/brand/motione-share.png", "description": "An expressive musical instrument controlled by your hands. It runs in the browser and the camera picture never leaves your device.", "applicationCategory": "MusicApplication", "operatingSystem": "Any", "browserRequirements": "Camera, WebAssembly, Web Audio", "inLanguage": ["en", "cs"], "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CZK" } }
+    </script>
     <link rel="icon" href="./brand/motione-favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./brand/motione.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./brand/motione-app-icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-DnHXlzb9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B4iSBnJl.css">
+    <script type="module" crossorigin src="./assets/index-D2DalWE2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DBHIsQzw.css">
   </head>
   <body data-view="home">
+    <noscript><p class="noscript">Motione needs JavaScript to run.</p></noscript>
     <header class="bar">
       <h1 class="brand">
         <!-- Source: scripts/build-brand.mjs. The five strokes are the five voices and light up with them. -->
@@ -27,36 +41,14 @@
         </svg></button>
       </h1>
 
+      <div class="notice" id="notice"></div>
+
       <div class="controls" id="controls" inert>
-        <div class="keys play-keys" role="group" aria-label="Performance">
-          <button class="key" id="tracking" type="button" aria-pressed="true" data-tip="Pause or resume hand tracking"><svg data-icon="track"></svg><span>Track</span><i class="lamp"></i></button>
-          <button class="key" id="mirror" type="button" aria-pressed="true" data-tip="Flip the picture so it behaves like a mirror"><svg data-icon="mirror"></svg><span>Mirror</span><i class="lamp"></i></button>
-          <button class="key" id="effects" type="button" aria-pressed="true" data-tip="Light trails, sparks and pulses"><svg data-icon="light"></svg><span>Light</span><i class="lamp"></i></button>
-          <button class="key" id="drums" type="button" aria-pressed="false" data-tip="Turn the picture into six drums. Hit down with your hand. Key D."><svg data-icon="drums"></svg><span>Drums</span><i class="lamp"></i></button>
-          <button class="key" id="accompaniment" type="button" aria-pressed="true" data-tip="Drums, bass and chords"><svg data-icon="band"></svg><span>Band</span><i class="lamp"></i></button>
-        </div>
-
-        <div class="display" role="group" aria-label="Transport">
-          <dl>
-            <div><dt>Time</dt><dd id="lcd-time">0:00</dd></div>
-            <div><dt>Bar</dt><dd id="lcd-bar">–</dd></div>
-            <div><dt>Chord</dt><dd id="lcd-chord">–</dd></div>
-          </dl>
-          <button type="button" id="open-tempo" data-tip="Change tempo, key and band"><span>Tempo</span><b id="lcd-tempo">104</b></button>
-        </div>
-
-        <div class="source" id="link" data-state="off">
-          <svg data-icon="camera"></svg>
-          <label for="camera">Camera</label><span class="status"><i class="lamp"></i><span id="link-text">Offline</span></span>
-          <select id="camera" disabled><option>Not connected</option></select>
-        </div>
-
-        <div class="keys run-keys" role="group" aria-label="Session">
-          <button class="key rec" id="record" type="button" disabled aria-pressed="false" data-tip="Record your performance. Settings choose between video and sound only."><svg data-icon="record"></svg><svg class="rec-mark" id="rec-mark" viewBox="0 0 96 96" aria-hidden="true"><path d="M4.85 63.89C13.87 62 18.16 53.32 18.31 44.75A4.7 4.7 0 0 1 27.69 45.25C27.12 57.43 18.05 68.74 5.15 68.11A2.12 2.12 0 0 1 4.85 63.89Z"/><path d="M8.71 78.41C29.13 72.63 34.71 43.5 36.83 25.51A4.7 4.7 0 0 1 46.17 26.49C43.79 47.32 34.02 79.67 9.29 82.59A2.12 2.12 0 0 1 8.71 78.41Z"/><path d="M19.92 88.47C45.63 75.77 49.14 33.24 55.39 8.6A4.7 4.7 0 0 1 64.61 10.4C58.09 36.78 51.21 82.83 21.08 92.53A2.12 2.12 0 0 1 19.92 88.47Z"/><path d="M38.64 89.07C58.84 75.67 65 45.61 72.51 24.13A4.7 4.7 0 0 1 81.49 26.87C73.5 49.57 64.26 82.15 40.36 92.93A2.12 2.12 0 0 1 38.64 89.07Z"/><path d="M59.51 89.13C71.88 77.97 78.99 60.74 86.24 46.01A4.7 4.7 0 0 1 94.76 49.99C86.74 65.1 76.99 84.36 61.49 92.87A2.12 2.12 0 0 1 59.51 89.13Z"/></svg><span id="record-text">Record</span></button>
-          <button class="key" id="stop" type="button" disabled data-tip="End the session and release the camera"><svg data-icon="stop"></svg><span>Stop</span></button>
-          <button class="key" id="mixer" type="button" aria-pressed="true" data-tip="Show or hide the channels, the output and the beat"><svg data-icon="mixer"></svg><span>Mixer</span><i class="lamp"></i></button>
+        <button class="source" id="link" type="button" popovertarget="camera-panel" data-state="off" data-tip="Camera, mirror and light"><i class="lamp"></i><svg data-icon="camera"></svg><b>Camera</b><span id="state" role="status">Not connected</span></button>
+        <div class="keys" role="group" aria-label="Application">
+          <button class="key" id="mixer" type="button" aria-pressed="true" data-tip="Show or hide the volume of the voices and the beat"><svg data-icon="mixer"></svg><span>Mixer</span></button>
           <button class="key" id="help" type="button" popovertarget="help-panel" data-tip="Gestures, keys and a tour of the studio. Key ?."><svg data-icon="help"></svg><span>Help</span></button>
-          <button class="key" id="settings" type="button" popovertarget="settings-panel" data-tip="Language, theme, light, labels and output level"><svg data-icon="settings"></svg><span>Settings</span></button>
+          <button class="key" id="settings" type="button" popovertarget="settings-panel" data-tip="Language, theme, recording and light"><svg data-icon="settings"></svg><span>Settings</span></button>
         </div>
       </div>
 
@@ -64,10 +56,10 @@
         <button class="link" type="button" popovertarget="help-panel">Help</button>
         <button class="link" id="open-studio" type="button">Open the studio</button>
         <div class="switch" role="group" aria-label="Language">
-          <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
-          <button type="button" data-language="cs" lang="cs" aria-pressed="false" aria-label="Čeština">CZ</button>
+          <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="EN, English">EN</button>
+          <button type="button" data-language="cs" lang="cs" aria-pressed="false" aria-label="CZ, čeština">CZ</button>
         </div>
-        <div class="switch" role="group" aria-label="Theme">
+        <div class="switch theme-switch" role="group" aria-label="Theme">
           <button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
           <button type="button" data-theme-choice="light" data-context="theme" aria-pressed="false">Light</button>
         </div>
@@ -81,6 +73,31 @@
         <div class="coach" id="coach" hidden></div>
       </section>
 
+      <!-- What hands need while they play. On a phone the same keys stand like those of a camera. -->
+      <section class="deck" id="deck" aria-label="Playing" inert>
+        <div class="modes" role="group" aria-label="What plays">
+          <button class="deck-key" id="drums" type="button" aria-pressed="false" data-tip="Turn the picture into six drums. Hit down with your hand. Key D."><svg data-icon="drums"></svg><span>Drums</span></button>
+          <button class="deck-key" id="accompaniment" type="button" aria-pressed="true" data-tip="Drums, bass and chords play along"><svg data-icon="band"></svg><span>Band</span></button>
+        </div>
+      <div class="loops" role="group" aria-label="Loops">
+        <button class="deck-key loop-key" id="loop" type="button" disabled aria-pressed="false" data-tip="Record what your hands play and repeat it. Starts at the next bar. Key L."><svg data-icon="loop"></svg><span id="loop-text">Loop</span></button>
+        <select id="loop-bars" aria-label="Length of the loop"><option value="1">1 bar</option><option value="2">2 bars</option><option value="4" selected>4 bars</option><option value="8">8 bars</option></select>
+        <div class="layers" id="layers"></div>
+        <button class="link" id="layers-more" type="button" popovertarget="layers-panel" hidden>Layers</button>
+      </div>
+        <div class="display" role="group" aria-label="Transport">
+          <dl>
+            <div><dt>Time</dt><dd id="lcd-time">0:00</dd></div>
+            <div><dt>Bar</dt><dd id="lcd-bar">–</dd></div>
+            <div><dt>Chord</dt><dd id="lcd-chord">–</dd></div>
+          </dl>
+          <button type="button" id="open-tempo" data-tip="Change tempo, key and band"><span>Tempo</span><b id="lcd-tempo">104</b></button>
+        </div>
+        <div class="takes" role="group" aria-label="Session">
+          <button class="deck-key rec" id="record" type="button" disabled aria-pressed="false" data-tip="Record your performance. Settings choose the shape of the video, or sound only."><svg data-icon="record"></svg><svg class="rec-mark" id="rec-mark" viewBox="0 0 96 96" aria-hidden="true"><path d="M4.85 63.89C13.87 62 18.16 53.32 18.31 44.75A4.7 4.7 0 0 1 27.69 45.25C27.12 57.43 18.05 68.74 5.15 68.11A2.12 2.12 0 0 1 4.85 63.89Z"/><path d="M8.71 78.41C29.13 72.63 34.71 43.5 36.83 25.51A4.7 4.7 0 0 1 46.17 26.49C43.79 47.32 34.02 79.67 9.29 82.59A2.12 2.12 0 0 1 8.71 78.41Z"/><path d="M19.92 88.47C45.63 75.77 49.14 33.24 55.39 8.6A4.7 4.7 0 0 1 64.61 10.4C58.09 36.78 51.21 82.83 21.08 92.53A2.12 2.12 0 0 1 19.92 88.47Z"/><path d="M38.64 89.07C58.84 75.67 65 45.61 72.51 24.13A4.7 4.7 0 0 1 81.49 26.87C73.5 49.57 64.26 82.15 40.36 92.93A2.12 2.12 0 0 1 38.64 89.07Z"/><path d="M59.51 89.13C71.88 77.97 78.99 60.74 86.24 46.01A4.7 4.7 0 0 1 94.76 49.99C86.74 65.1 76.99 84.36 61.49 92.87A2.12 2.12 0 0 1 59.51 89.13Z"/></svg><span id="record-text">Record</span></button>
+          <button class="deck-key" id="stop" type="button" disabled data-tip="End the session and release the camera"><svg data-icon="stop"></svg><span>Stop</span></button>
+        </div>
+      </section>
 
       <section class="plate" id="launch" data-step="welcome" aria-label="Start">
         <div class="plate-say">
@@ -115,6 +132,10 @@
             <button class="button main large" type="button" id="start-camera"><svg data-icon="camera"></svg><span id="start-text">Connect camera</span></button>
             <button class="button large" type="button" id="start-pointer"><svg data-icon="pointer"></svg><span>Try without camera</span></button>
           </div>
+          <div class="hosted" id="hosted" hidden>
+            <p id="hosted-text"></p>
+            <div class="actions"><a class="button" id="outside">Open in browser</a><button class="button" id="copy-address" type="button">Copy address</button></div>
+          </div>
           <p class="fine" id="privacy">Your camera feed is processed locally and never uploaded.</p>
           <button class="button large" id="cancel" type="button" hidden>Cancel</button>
         </div>
@@ -124,19 +145,14 @@
         <div class="side-inner">
           <button class="now-playing" id="open-sounds" type="button" data-tip="Choose sounds"><b id="now-pack"></b><span id="now-line"></span><svg data-icon="down"></svg></button>
           <section class="channels" id="voices" aria-label="Voices"></section>
+          <section class="master">
+            <label for="volume">Output</label><span class="readout" id="out-level"></span>
+            <div class="master-level" aria-hidden="true"><i id="out-bar"></i></div>
+            <input id="volume" type="range" min="0" max="1" step="0.05" data-tip="Volume of everything" />
+          </section>
           <section class="sequence">
             <h2>Beat</h2>
             <canvas id="sequencer" role="img" aria-label="One bar of kick, snare, hi-hat, bass, chords, melody and snaps"></canvas>
-          </section>
-          <section class="scope">
-            <header>
-              <h2>Output <span class="readout" id="out-level"></span></h2>
-              <div class="switch" role="group" aria-label="Analyser mode">
-                <button type="button" data-analyser="spectrum" aria-pressed="true">Spectrum</button>
-                <button type="button" data-analyser="waveform" aria-pressed="false">Wave</button>
-              </div>
-            </header>
-            <canvas id="analyser" role="img" aria-label="Live analysis of the audio output"></canvas>
           </section>
         </div>
       </aside>
@@ -144,19 +160,13 @@
       <section class="dock" id="dock" data-tab="score" aria-label="Workspace" inert>
         <header>
           <div class="tabs" id="tabs" role="tablist" aria-label="Workspace">
-            <button role="tab" type="button" id="tab-score" aria-controls="panel-score" aria-selected="true"><svg data-icon="score"></svg><span>Score</span></button>
-            <button role="tab" type="button" id="tab-sounds" aria-controls="panel-sounds" aria-selected="false" tabindex="-1"><svg data-icon="sounds"></svg><span>Sounds</span></button>
-            <button role="tab" type="button" id="tab-drums" aria-controls="panel-drums" aria-selected="false" tabindex="-1"><svg data-icon="drums"></svg><span>Drums</span></button>
-            <button role="tab" type="button" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1"><svg data-icon="music"></svg><span>Music</span></button>
-            <button role="tab" type="button" id="tab-mix" aria-controls="panel-mix" aria-selected="false" tabindex="-1"><svg data-icon="mix"></svg><span>Mix</span></button>
-            <button role="tab" type="button" id="tab-hands" aria-controls="panel-hands" aria-selected="false" tabindex="-1"><svg data-icon="hands"></svg><span>Hands</span></button>
-            <button role="tab" type="button" id="tab-monitor" aria-controls="panel-monitor" aria-selected="false" tabindex="-1"><svg data-icon="monitor"></svg><span>Monitor</span></button>
-          </div>
-          <div class="loops" role="group" aria-label="Loops">
-            <button class="button loop-key" id="loop" type="button" disabled aria-pressed="false" data-tip="Record what your hands play and repeat it. Starts at the next bar. Key L."><svg data-icon="loop"></svg><span id="loop-text">Loop</span></button>
-            <select id="loop-bars" aria-label="Length of the loop"><option value="1">1 bar</option><option value="2">2 bars</option><option value="4" selected>4 bars</option><option value="8">8 bars</option></select>
-            <div class="layers" id="layers"></div>
-            <button class="link" id="layers-more" type="button" popovertarget="layers-panel" hidden>Layers</button>
+            <button role="tab" type="button" id="tab-score" aria-controls="panel-score" aria-selected="true">Score</button>
+            <button role="tab" type="button" id="tab-sounds" aria-controls="panel-sounds" aria-selected="false" tabindex="-1">Sounds</button>
+            <button role="tab" type="button" id="tab-drums" aria-controls="panel-drums" aria-selected="false" tabindex="-1">Drums</button>
+            <button role="tab" type="button" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1">Music</button>
+            <button role="tab" type="button" id="tab-mix" aria-controls="panel-mix" aria-selected="false" tabindex="-1">Mix</button>
+            <button role="tab" type="button" id="tab-hands" aria-controls="panel-hands" aria-selected="false" tabindex="-1">Hands</button>
+            <button role="tab" type="button" id="tab-monitor" aria-controls="panel-monitor" aria-selected="false" tabindex="-1">Monitor</button>
           </div>
           <div class="dock-tools" id="timeline-tools">
             <button class="button" id="live" type="button" hidden>Back to live</button>
@@ -195,9 +205,10 @@
             <canvas id="motion" role="img" aria-label="Opening of the leading hand over time with the thresholds for sound and snaps"></canvas>
           </section>
           <section class="m-signal">
-            <h3>Signal <span class="readout" id="dominant"></span></h3>
-            <canvas id="signal-wave" role="img" aria-label="Output waveform"></canvas>
-            <canvas id="signal-spectrum" role="img" aria-label="Output spectrum"></canvas>
+            <h3>Signal <span class="readout" id="dominant"></span>
+              <span class="switch" role="group" aria-label="Analyser mode"><button type="button" data-analyser="spectrum" aria-pressed="true">Spectrum</button><button type="button" data-analyser="waveform" aria-pressed="false">Wave</button></span>
+            </h3>
+            <canvas id="analyser" role="img" aria-label="Live analysis of the audio output"></canvas>
           </section>
           <section class="m-timing">
             <h3>Frame timing</h3>
@@ -218,11 +229,14 @@
       </section>
     </main>
 
-    <footer class="foot" id="foot">
-      <p class="state" id="link-state" data-state="off"><i class="lamp"></i><span id="state" role="status">Ready</span></p>
-      <div class="notice" id="notice"></div>
-      <p class="rate" id="vision"></p>
-    </footer>
+    <div class="sheet camera-panel" id="camera-panel" popover>
+      <h2>Camera</h2>
+      <label class="field"><span>Picture from</span><select id="camera" disabled><option>Not connected</option></select></label>
+      <button class="field toggle" id="mirror" type="button" aria-pressed="true"><span>Mirror<span class="hint">The picture behaves like a mirror</span></span><i></i></button>
+      <button class="field toggle" id="tracking" type="button" aria-pressed="true"><span>Follow the hands<span class="hint">Switched off, nothing plays</span></span><i></i></button>
+      <button class="field toggle" id="effects" type="button" aria-pressed="true"><span>Light<span class="hint">Trails, sparks and pulses</span></span><i></i></button>
+      <p class="rate"><span id="vision"></span><button class="link" id="open-monitor" type="button">Monitor</button></p>
+    </div>
 
     <div class="sheet" id="settings-panel" popover>
       <h2>Settings</h2>
@@ -249,10 +263,13 @@
         <select id="record-kind"><option value="video">Video with sound</option><option value="audio">Sound only</option></select>
       </div>
       <div class="field">
+        <label for="shape">Shape of the video</label>
+        <select id="shape"><option value="auto">By the screen</option><option value="portrait">Upright, for TikTok</option><option value="landscape">Wide, for YouTube</option></select>
+      </div>
+      <div class="field">
         <label for="details">Detailed hand labels</label>
         <input id="details" type="checkbox" role="switch" />
       </div>
-      <div class="control slider"><label class="label" for="volume">Output level</label><output id="volume-value"></output><input id="volume" type="range" min="0" max="1" step="0.05" /></div>
       <div class="control slider"><label class="label" for="trails">Light trails</label><output id="trails-value"></output><input id="trails" type="range" min="0" max="1" step="0.05" /></div>
       <div class="control slider"><label class="label" for="particles">Sparks</label><output id="particles-value"></output><input id="particles" type="range" min="0" max="1" step="0.05" /></div>
       <div class="actions">
@@ -289,17 +306,30 @@
         <div><dt><kbd>1</kbd> – <kbd>6</kbd></dt><dd>Hit a drum</dd></div>
         <div><dt><kbd>L</kbd></dt><dd>Record a loop</dd></div>
         <div><dt><kbd>?</kbd></dt><dd>This help</dd></div>
-        <div><dt><kbd>Space</kbd></dt><dd>Opens the hand when you play without a camera, arrows move it</dd></div>
+        <div><dt><kbd data-context="key">Space</kbd></dt><dd>Opens the hand when you play without a camera, arrows move it</dd></div>
       </dl>
       </div>
       <h3>When something does not work</h3>
       <dl class="facts-list">
-        <div><dt>The hand moves the other way</dt><dd>Switch Mirror in the bar.</dd></div>
+        <div><dt>The hand moves the other way</dt><dd>Open Camera and switch Mirror.</dd></div>
         <div><dt>The hand is not found</dt><dd>Add light, step back and show the whole hand, best a little from the side.</dd></div>
         <div><dt>Hits get lost</dt><dd>More light helps most. Then add sensitivity in Drums, or let the program learn your strokes.</dd></div>
-        <div><dt>No sound</dt><dd>Check the output level in Settings and the volume of your device.</dd></div>
+        <div><dt>No sound</dt><dd>Check the volume in Mix and the volume of your device. On an iPhone also turn the ringer on.</dd></div>
       </dl>
+      <h3>Test recording</h3>
+      <p class="credit">Records a video with sound, the points of your hands and how fast your device was, up to three minutes. The author can find out from it what to improve. Nothing is sent by itself.</p>
+      <button class="button" id="field-test" type="button">Record a test</button>
     </div>
+    <dialog class="clip" id="clip" aria-labelledby="clip-title">
+      <h2 id="clip-title" data-clip="title">Your recording</h2>
+      <div class="clip-player" data-clip="player"></div>
+      <p class="about" data-clip="text"></p>
+      <div class="actions">
+        <button class="button" type="button" data-clip="share">Share</button>
+        <button class="button" type="button" data-clip="save">Save</button>
+        <button class="link" type="button" data-clip="drop">Throw away</button>
+      </div>
+    </dialog>
     <div class="sheet layers-panel" id="layers-panel" popover>
       <h2>Layers</h2>
       <ol id="layer-list"></ol>
