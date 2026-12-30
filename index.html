@@ -30,13 +30,13 @@
     <link rel="icon" href="./brand/motione.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./brand/motione-app-icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/index-DRdX_2TF.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/handshape-Cl5zT9tv.js">
-    <link rel="stylesheet" crossorigin href="./assets/handshape-D0SYRJh3.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-COzuQxgy.css">
+    <script type="module" crossorigin src="./assets/index-DwU9I7yF.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-CF8d-GxN.js">
+    <link rel="stylesheet" crossorigin href="./assets/preload-helper-D0SYRJh3.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BaYcS7r-.css">
   </head>
   <body>
-    <a class="skip" href="#strokes">Skip to the content</a>
+    <a class="skip" href="#main">Skip to the content</a>
     <canvas id="scene" data-theme="dark" aria-hidden="true"></canvas>
     <header class="top">
       <a class="logo" href="#start" aria-label="Motione, to the beginning"><!-- Source: scripts/build-brand.mjs -->
@@ -50,66 +50,65 @@
           <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="EN, English">EN</button>
           <button type="button" data-language="cs" lang="cs" aria-pressed="false" aria-label="CZ, čeština">CZ</button>
         </div>
-        <a class="button main play" href="./app.html">Play</a>
+        <a class="play" href="./app.html">Play</a>
       </div>
     </header>
 
-    <main>
-      <section class="part first" id="start">
-        <div class="say">
-          <div class="go"><a class="button main large enter" href="./app.html">Enter Motione</a><p class="fine">Free, in the browser, without an account.</p></div>
-          <h1 data-fit>Make music with movement.</h1>
+    <main id="main">
+      <section id="start">
+        <div class="sign" id="sign"></div>
+        <h1>Make music with movement.</h1>
+        <div class="intro">
+          <p>Motione is a musical instrument you play with your hands. The camera follows them and the program turns their movement into sound.</p>
+          <a class="enter" href="./app.html"><i></i><i></i><i></i><i></i><i></i><span>Enter Motione</span></a>
         </div>
       </section>
-      <section class="part" id="strokes">
-        <div class="say">
-          <h2 data-split="lines">Five strokes. Five fingers.</h2>
+
+      <section id="playing" aria-labelledby="playing-title">
+        <div class="board" id="board"></div>
+        <div class="told">
+          <h2 id="playing-title">How to play</h2>
+          <p><span data-act="0">Open your hand and a string sounds.</span> <span data-act="1">High notes are up, low ones are down.</span> <span data-act="2">Close the hand and it is quiet.</span> <span>Every note belongs to the key, so you can not play a wrong one.</span></p>
         </div>
       </section>
-      <section class="part" id="strings">
-        <div class="say">
-          <h2 data-split="strings">The air is full of strings.</h2>
-          <div class="try">
-            <button class="button large" id="listen" type="button" aria-pressed="false"><i class="lamp"></i><span>Turn on the sound</span></button>
-            <p class="mouse">Run the pointer over them.</p><p class="touch">Run a finger over them.</p>
+
+      <section id="sounds" aria-labelledby="sounds-title">
+        <h2 id="sounds-title">45 instruments</h2>
+        <p class="aside">You can try them here without a camera. Tap a name and it plays.</p>
+        <h3>Recorded from real instruments</h3>
+        <ul class="names" id="recorded"></ul>
+        <h3>Electronic</h3>
+        <ul class="names" id="electronic"></ul>
+      </section>
+
+      <section id="loop" aria-labelledby="loop-title">
+        <div class="ring" id="ring"></div>
+        <div class="kit">
+          <h2 id="loop-title">Drums and loops</h2>
+          <p>Tap a rhythm. What you play comes back after two bars and you can add to it.</p>
+          <div class="pads" id="pads" role="group" aria-label="Drums"></div>
+          <div class="kit-do">
+            <button class="button" id="run" type="button" aria-pressed="false"><i class="lamp"></i><span>Play the loop</span></button>
+            <button class="link" id="clear" type="button">Clear it</button>
           </div>
         </div>
       </section>
-      <section class="part" id="duet">
-        <div class="say">
-          <h2>Each hand plays its own.</h2>
-          <p>45 instruments, 30 of them recorded from real ones.</p>
-        </div>
+
+      <section id="facts" aria-labelledby="facts-title">
+        <h2 id="facts-title">Good to know</h2>
+        <dl>
+          <div><dt>Price</dt><dd>Free. No account and no advertising.</dd></div>
+          <div><dt>Camera</dt><dd>Your hands are recognised in your own device. The picture is never sent anywhere.</dd></div>
+          <div><dt>What you need</dt><dd>A computer or a phone with a camera, and some light. Without a camera you can play with the mouse or a finger.</dd></div>
+          <div><dt>Video</dt><dd>A video with sound, upright or wide. The file stays with you.</dd></div>
+          <div><dt>Installation</dt><dd>None. On a phone you can add Motione to the home screen and it opens like an app.</dd></div>
+        </dl>
       </section>
-      <section class="part" id="drums">
-        <div class="say">
-          <h2>Hit the air.</h2>
-          <p>The harder you strike, the louder it sounds.</p>
-        </div>
-      </section>
-      <section class="part" id="loops">
-        <div class="say">
-          <h2>You are the band.</h2>
-          <p>Record a loop and play over it.</p>
-        </div>
-      </section>
-      <section class="part" id="video">
-        <div class="say">
-          <h2>Show it to the world.</h2>
-          <p>A video with sound, upright for TikTok or wide for YouTube.</p>
-        </div>
-      </section>
-      <section class="part" id="private">
-        <div class="say">
-          <h2>Your camera stays yours.</h2>
-          <p>Hands are recognised right in your device. The picture is never sent anywhere.</p>
-        </div>
-      </section>
-      <section class="part last" id="play">
-        <div class="say">
-          <h2 data-fit>Hands up.</h2>
-          <div class="go"><a class="button main large enter" href="./app.html">Enter Motione</a><p class="fine">Free, in the browser, without an account.</p><a class="sources" href="./credits.txt">Recordings and licences</a></div>
-        </div>
+
+      <section id="end">
+        <div class="sign" id="sign-end"></div>
+        <a class="enter" href="./app.html"><i></i><i></i><i></i><i></i><i></i><span>Enter Motione</span></a>
+        <a class="sources" href="./credits.txt">Recordings and licences</a>
       </section>
     </main>
   </body>
