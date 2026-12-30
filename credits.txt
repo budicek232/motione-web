@@ -1,13 +1,13 @@
 Motione: sources of the instrument recordings
 
-Every acoustic instrument and the electric piano is played from recordings of a real instrument.
+Every sound of Motione is a recording of a real instrument.
 Changes made to all recordings: selected, trimmed, tuned by measurement, levelled, looped where the note is held, encoded as Opus.
 
 Versilian Community Sample Library
   Author: Versilian Studios and contributors
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/sgossner/VCSL
-  Used for: Grand Piano, Upright Piano, Soft Piano, Concert Harp, Marimba, Vibraphone, Kalimba, Glockenspiel, Hand Chimes, Tubular Bells, Hand Percussion, Orchestral Percussion
+  Used for: Grand Piano, Upright Piano, Soft Piano, Concert Harp, Harpsichord, Pipe Organ, Full Organ, Bowed Psaltery, Vietnamese Zither, Tenor Saxophone, Harmonica, Balafon, Marimba, Vibraphone, Kalimba, Glockenspiel, Hand Chimes, Tubular Bells, Hand Percussion, Orchestral Percussion
 
 jRhodes3c, 1977 Rhodes Mark I Stage 73
   Author: Jeff Learman
@@ -19,7 +19,7 @@ VSCO 2 Community Edition
   Author: Versilian Studios
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/sgossner/VSCO-2-CE
-  Used for: Solo Violin, Violas, String Ensemble, Bowed Double Bass, Flute, Clarinet, Oboe, French Horn, Trumpet, Trombone
+  Used for: Solo Violin, Violas, String Ensemble, Bowed Double Bass, Tremolo Strings, Flute, Clarinet, Oboe, French Horn, Trumpet, Trombone
 
 Bigcat Cello
   Author: Karoryfer Samples and Bigcat Instruments
@@ -57,6 +57,30 @@ Double Bass
   Source: https://github.com/sfzinstruments/dsmolken.double-bass
   Used for: Plucked Double Bass
 
+Pastabass
+  Author: Karoryfer Samples, recorded by spacecoyote
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/karoryfer.pastabass
+  Used for: Fingered Bass Guitar, Picked Bass Guitar, Muted Bass Guitar
+
+Growlybass
+  Author: Karoryfer Samples
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/karoryfer.growlybass
+  Used for: Bright Bass Guitar
+
+Fashionbass
+  Author: Karoryfer Samples
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/sfzinstruments/karoryfer.fashionbass
+  Used for: Low Bass Guitar
+
+Electric Guitar FSBS, distorted
+  Author: FreePats project
+  Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://github.com/freepats/electric-guitar-FSBS-dist2
+  Used for: Overdriven Guitar
+
 Hang in D minor
   Author: FreePats project
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
@@ -68,9 +92,3 @@ Virtuosity Drums
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/sfzinstruments/virtuosity_drums
   Used for: Acoustic Drum Kit, Hand Percussion, Drum and Bass Kit
-
-Letters of the notes and instrument names: Archivo
-  Author: The Archivo Project Authors (Omnibus-Type)
-  Licence: SIL Open Font License 1.1, https://openfontlicense.org
-  Source: https://github.com/Omnibus-Type/Archivo
-  Changes: one width, only the characters the interface needs

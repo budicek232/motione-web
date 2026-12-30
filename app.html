@@ -32,12 +32,12 @@
     <meta name="apple-mobile-web-app-title" content="Motione" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./assets/app-BANku60A.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/prints-Tb1TQpF2.js">
-    <link rel="modulepreload" crossorigin href="./assets/instrument-CUK67Em1.js">
-    <link rel="modulepreload" crossorigin href="./assets/engine-p1hDfrgi.js">
+    <script type="module" crossorigin src="./assets/app-D4W2oMAl.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/prints-o24Xpxq5.js">
+    <link rel="modulepreload" crossorigin href="./assets/instrument-B81MSzSd.js">
+    <link rel="modulepreload" crossorigin href="./assets/engine-COlEa7wN.js">
     <link rel="stylesheet" crossorigin href="./assets/prints-D0SYRJh3.css">
-    <link rel="stylesheet" crossorigin href="./assets/app-BoN2i1DZ.css">
+    <link rel="stylesheet" crossorigin href="./assets/app-DV6LQ7bD.css">
   </head>
   <body data-view="home">
     <noscript><p class="noscript">Motione needs JavaScript to run.</p></noscript>
@@ -161,7 +161,7 @@
             <input id="volume" type="range" min="0" max="1" step="0.05" data-tip="Volume of everything" />
           </section>
           <section class="sequence">
-            <h2>Beat</h2>
+            <h2>Beat <button class="link" id="open-beat" type="button">Make my own</button></h2>
             <canvas id="sequencer" role="img" aria-label="One bar of kick, snare, hi-hat, bass, chords, melody and snaps"></canvas>
           </section>
         </div>
@@ -173,6 +173,7 @@
             <button role="tab" type="button" id="tab-score" aria-controls="panel-score" aria-selected="true">Score</button>
             <button role="tab" type="button" id="tab-sounds" aria-controls="panel-sounds" aria-selected="false" tabindex="-1">Instruments</button>
             <button role="tab" type="button" id="tab-drums" aria-controls="panel-drums" aria-selected="false" tabindex="-1">Drums</button>
+            <button role="tab" type="button" id="tab-beat" aria-controls="panel-beat" aria-selected="false" tabindex="-1">Beat</button>
             <button role="tab" type="button" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1">Music</button>
             <button role="tab" type="button" id="tab-mix" aria-controls="panel-mix" aria-selected="false" tabindex="-1">Mix</button>
             <button role="tab" type="button" id="tab-hands" aria-controls="panel-hands" aria-selected="false" tabindex="-1">Gestures</button>
@@ -195,6 +196,7 @@
           </div>
           <div class="panel studio sounds" role="tabpanel" id="panel-sounds" aria-labelledby="tab-sounds" hidden></div>
           <div class="panel studio drums" role="tabpanel" id="panel-drums" aria-labelledby="tab-drums" hidden></div>
+          <div class="panel studio beat" role="tabpanel" id="panel-beat" aria-labelledby="tab-beat" hidden></div>
           <div class="panel studio music" role="tabpanel" id="panel-music" aria-labelledby="tab-music" hidden></div>
           <div class="panel studio mix" role="tabpanel" id="panel-mix" aria-labelledby="tab-mix" hidden></div>
           <div class="panel studio hands" role="tabpanel" id="panel-hands" aria-labelledby="tab-hands" hidden></div>
