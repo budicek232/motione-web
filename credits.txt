@@ -7,7 +7,7 @@ Versilian Community Sample Library
   Author: Versilian Studios and contributors
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/sgossner/VCSL
-  Used for: Grand Piano, Upright Piano, Soft Piano, Concert Harp, Harpsichord, Pipe Organ, Full Organ, Bowed Psaltery, Vietnamese Zither, Tenor Saxophone, Harmonica, Balafon, Marimba, Vibraphone, Kalimba, Glockenspiel, Hand Chimes, Tubular Bells, Hand Percussion, Orchestral Percussion
+  Used for: Grand Piano, Upright Piano, Soft Piano, Concert Harp, Harpsichord, Pipe Organ, Full Organ, Bowed Psaltery, Vietnamese Zither, Tenor Saxophone, Harmonica, Balafon, Marimba, Vibraphone, Kalimba, Glockenspiel, Hand Chimes, Tubular Bells, Film Pad, Hand Percussion, Orchestral Percussion
 
 jRhodes3c, 1977 Rhodes Mark I Stage 73
   Author: Jeff Learman
@@ -19,7 +19,7 @@ VSCO 2 Community Edition
   Author: Versilian Studios
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/sgossner/VSCO-2-CE
-  Used for: Solo Violin, Violas, String Ensemble, Bowed Double Bass, Tremolo Strings, Flute, Clarinet, Oboe, French Horn, Trumpet, Trombone
+  Used for: Solo Violin, Violas, String Ensemble, Bowed Double Bass, Tremolo Strings, Film Pad, Flute, Clarinet, Oboe, French Horn, Trumpet, Trombone
 
 Bigcat Cello
   Author: Karoryfer Samples and Bigcat Instruments
@@ -86,6 +86,12 @@ Hang in D minor
   Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Source: https://github.com/freepats/hang-D-minor
   Used for: Handpan
+
+epic-choir, derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), https://doi.org/10.5281/zenodo.1442513
+  Author: thepok and the twenty singers of VocalSet
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Source: https://github.com/thepok/epic-choir
+  Used for: Mixed Choir, Soft Choir, Low Choir, Film Pad
 
 Virtuosity Drums
   Author: Versilian Studios and Karoryfer Samples
